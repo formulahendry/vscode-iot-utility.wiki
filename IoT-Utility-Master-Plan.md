@@ -1,0 +1,1 @@
+As 2018 comes to an end, now is the time to look towards the future. By looking back the year of 2018, 
