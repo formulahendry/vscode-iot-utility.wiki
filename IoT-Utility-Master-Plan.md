@@ -8,4 +8,6 @@ In IoT world, real-time collaborative development is really important. When deve
 
 When customers has problem on his IoT device, the OEMs usually find it really hard to troubleshoot the issues. WIth IoT Utitily, we want to let the OEMs easily access and debug the customers device remotely, and find the root cause quickly.
 
-## interactive education
+## Interactive Education
+
+When giving a lecture to a remote classroom, it is hard to let every student own a real device. IoT Utility wants to help teacher share as more device information as possible with students, also adds read-only mode to prevent unnecessary or accidental edits to the IoT device during a lecture, while being able to elevate individual users to read/write to make changes for the IoT device.
