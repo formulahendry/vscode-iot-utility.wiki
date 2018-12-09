@@ -2,11 +2,11 @@ As 2018 comes to an end, now is the time to look towards the future. By looking 
 
 ## Collaborative Development
 
-In IoT world, real-time collaborative development is really important. When developing for an IoT project, not every developer would have a real device on his hand. Imagine that there is a 10 persons startup team to develop an IoT project, but they only 3 devices. With IoT Utitily, we want to make it easy to share 3 devices for all 10 members with great Co-debugging and Co-debugging experience. 
+In IoT world, real-time collaborative development is really important. When developing for an IoT project, not every developer would have a real device on his hand. Imagine that there is a 10 persons startup team to develop an IoT project, but they only have 3 devices. With IoT Utitily, we want to make it easy to share 3 devices for all 10 members with great Co-debugging and Co-debugging experience. 
 
 ## Remote Assistance
 
-When customers has problem on his IoT device, the OEMs usually find it really hard to troubleshoot the issues. WIth IoT Utitily, we want to let the OEMs easily access and debug the customers device remotely, and find the root cause quickly.
+When customers has problem on his IoT device, the OEMs usually find it really hard to troubleshoot the issues. With IoT Utitily, we want to let the OEMs easily access and debug the customers device remotely, and find the root cause quickly.
 
 ## Interactive Education
 
