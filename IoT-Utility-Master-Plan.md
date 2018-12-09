@@ -10,4 +10,4 @@ When customers has problem on his IoT device, the OEMs usually find it really ha
 
 ## Interactive Education
 
-When giving a lecture to a remote classroom, it is hard to let every student own a real device. IoT Utility wants to help teacher share as more device information as possible with students, also adds read-only mode to prevent unnecessary or accidental edits to the IoT device during a lecture, while being able to elevate individual users to read/write to make changes for the IoT device.
+When giving a IoT lecture to a remote classroom, it is hard to let every student own a real device. IoT Utility wants to help teacher share as more device information as possible with students, also adds read-only mode to prevent unnecessary or accidental edits to the IoT device during a lecture, while being able to elevate individual student to read/write to make changes for the IoT device.
